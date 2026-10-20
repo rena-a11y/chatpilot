@@ -1,0 +1,6 @@
+# Build outputs (attach APKs to a GitHub Release instead)
+*.apk
+
+# Secrets / local data
+.env
+*.db
